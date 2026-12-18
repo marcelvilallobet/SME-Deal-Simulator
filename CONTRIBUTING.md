@@ -1,6 +1,10 @@
-# Contribuir / Contributing
+# Contributing / Contribuir
 
-¡Gracias por querer ayudar! 🙌 / Thanks for helping!
+Thanks for helping! / ¡Gracias por querer ayudar! 🙌
+
+## 🇬🇧 Adding a role
+
+Each role is **one file** in `roles/`. Fork, copy `roles/sell-side.js`, edit, add a `<script>` tag in `index.html`, play-test in both languages and open a pull request.
 
 ## 🇪🇸 Cómo añadir un rol
 
@@ -25,11 +29,7 @@ No hace falta saber mucho JavaScript: el 90% es texto. Si te atascas, abre un *i
 - **Ficticio**: nada de empresas o personas reales.
 - **Humor sí, mal gusto no.**
 
-## 🇬🇧 Adding a role
-
-Each role is **one file** in `roles/`. Fork, copy `roles/sell-side.js`, edit, add a `<script>` tag in `index.html`, play-test in both languages and open a pull request.
-
-## Formato de un rol / Role format
+## Role format / Formato de un rol
 
 ```js
 DealSim.registerRole({

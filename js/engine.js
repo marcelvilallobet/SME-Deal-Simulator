@@ -45,7 +45,7 @@
     roles: [],
     glossary: [],
     placeholders: [],
-    lang: "es",
+    lang: "en",
     game: null,
 
     registerRole(role) { this.roles.push(role); },
@@ -176,8 +176,8 @@
     // ---------- rendering ----------
     start() {
       const saved = store.get("pyme-deal-sim-lang");
-      if (saved === "en" || saved === "es") this.lang = saved;
-      else if ((navigator.language || "").slice(0, 2) !== "es") this.lang = "en";
+      // English first; Spanish via the toggle (remembered per browser)
+      this.lang = (saved === "en" || saved === "es") ? saved : "en";
       document.querySelectorAll(".lang-toggle button").forEach(b =>
         b.addEventListener("click", () => this.setLang(b.dataset.lang)));
       document.getElementById("btn-glossary").addEventListener("click", () => this.openGlossary());
