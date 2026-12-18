@@ -1,4 +1,4 @@
-/* Pyme Deal Simulator — engine
+/* SME Deal Simulator — engine
  * Generic, role-agnostic. Roles live in /roles and call DealSim.registerRole({...}).
  * See CONTRIBUTING.md for the role format.
  */

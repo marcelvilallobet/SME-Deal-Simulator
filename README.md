@@ -1,4 +1,4 @@
-# Pyme Deal Simulator 🇪🇸 → 🇺🇸
+# SME Deal Simulator 🇪🇸 → 🇺🇸
 
 **Un simulador gratuito y open source de cómo se vende una pyme española a un comprador americano.**
 **A free, open-source simulator of how a Spanish SME gets sold to a US buyer.**
