@@ -3,7 +3,7 @@
 **Un simulador gratuito y open source de cómo se vende una pyme española a un comprador americano.**
 **A free, open-source simulator of how a Spanish SME gets sold to a US buyer.**
 
-▶️ **Jugar / Play:** `https://<usuario>.github.io/<repo>/` *(activa GitHub Pages: Settings → Pages → Deploy from branch → `main` / root)*
+▶️ **Jugar / Play:** `https://marcelvilallobet.github.io/SME-Deal-Simulator/` *(activa GitHub Pages: Settings → Pages → Deploy from branch → `main` / root)*
 
 ---
 
@@ -76,7 +76,7 @@ roles/sell-side.js  ← the sell-side adviser role
 ```
 
 ## Credits / Créditos
-Idea and direction: **<!-- AUTHOR -->**
+Idea and direction: **Marcel Vilallobet ([@marcelvilallobet](https://github.com/marcelvilallobet))**
 Inspired in part by Samir Saad's [M&A Leadership Simulator](https://github.com/SamirSaad786/mergers-acquisitions), which covers the post-deal integration side.
 
 License: [MIT](LICENSE)
