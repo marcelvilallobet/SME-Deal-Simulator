@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pyme Deal Simulator · M&A de una pyme española</title>
+  <meta name="claude:search" content="Juego educativo en el navegador que simula la venta de una pyme española ficticia a un comprador estadounidense, de principio a fin. Juegas como asesor sell-side y tomas decisiones en nueve fases, del mandato al cierre, con un panel de valoración, tensión competitiva y certeza de cierre. Bilingüe español e inglés. Es un simulador de M&A o juego de negocio.">
+  <meta name="description" content="Simulador educativo y open source de la venta de una pyme española a un comprador estadounidense. / Open-source educational simulator of a Spanish SME sold to a US buyer.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">⇄</span>
+      <span class="brand-name">Pyme Deal Simulator</span>
+    </div>
+    <nav class="top-actions">
+      <button class="ghost" id="btn-glossary" type="button"></button>
+      <button class="ghost" id="btn-restart" type="button"></button>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="app"></div>
+
+  <div class="modal" id="glossary-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="glossary-title">
+      <div class="modal-head">
+        <h2 id="glossary-title"></h2>
+        <button class="ghost" id="glossary-close" type="button">✕</button>
+      </div>
+      <div id="glossary-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer" id="footer"></footer>
+
+  <!-- Engine + shared content -->
+  <script src="js/config.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/glossary.js"></script>
+  <!-- Roles: add yours here (see CONTRIBUTING.md) -->
+  <script src="roles/sell-side.js"></script>
+  <script>DealSim.start();</script>
+</body>
+</html>
